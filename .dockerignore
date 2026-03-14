@@ -1,0 +1,7 @@
+node_modules
+dist
+*.m4b
+*.mp3
+*.jpg
+*.png
+.git
